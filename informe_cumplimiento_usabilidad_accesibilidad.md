@@ -58,11 +58,11 @@ El diseño universal está arraigado en la aplicación, asegurando que el conten
 ### Navegación y Operabilidad por Teclado
 El 100% de la funcionalidad crítica es operable mediante teclado sin necesidad de usar ratón. El flujo de interacción respeta el orden natural del DOM.
 *   **Evidencia en Código:** Uso semántico de elementos HTML interactivos (`<button>`, `<a>`, `<input>`), los cuales reciben el foco del teclado de forma nativa sin requerir parches de `tabIndex` antinaturales. Los cuadros de diálogo (como `FollowsDialog.jsx` o `SettingsDialog.jsx`) capturan correctamente el foco mediante trampas de foco (`useFocusTrap`) cuando se abren y se cierran de forma accesible al pulsar la tecla `Escape`.
-*   **Enlaces de Salto (Skip Links - WCAG 2.4.1):** Se ha implementado un enlace de salto directo al principio de la estructura del documento en [ClientLayout.jsx](file:///c:/Users/donat/Desktop/Ingenieria%20Multimedia/Ussabilidad%20y%20Accesibilidad/MultiMeet/src/components/layout/ClientLayout.jsx) para omitir la cabecera repetitiva y pasar directamente al contenido principal al presionar la tecla `Tab`:
+*   **Enlaces de Salto (Skip Links - WCAG 2.4.1):** Se ha implementado un enlace de salto directo al principio de la estructura del documento en [ClientLayout.jsx](src/components/layout/ClientLayout.jsx) para omitir la cabecera repetitiva y pasar directamente al contenido principal al presionar la tecla `Tab`:
     ```jsx
     <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute ...">Saltar al contenido principal</a>
     ```
-*   **Visibilidad de Foco (WCAG 2.4.7):** Se ha diseñado una regla de contorno de enfoque explícita para la interfaz de navegación por teclado en el modo de alto contraste en [globals.css](file:///c:/Users/donat/Desktop/Ingenieria%20Multimedia/Ussabilidad%20y%20Accesibilidad/MultiMeet/src/app/globals.css):
+*   **Visibilidad de Foco (WCAG 2.4.7):** Se ha diseñado una regla de contorno de enfoque explícita para la interfaz de navegación por teclado en el modo de alto contraste en [globals.css](src/app/globals.css):
     ```css
     .high-contrast *:focus-visible {
       outline: 4px solid #FFFF00 !important;

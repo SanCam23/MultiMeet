@@ -2,7 +2,6 @@ import { clerkMiddleware, createRouteMatcher } from '@clerk/nextjs/server'
 
 const isPublicRoute = createRouteMatcher([
   '/api/webhooks/clerk(.*)', 
-  '/api/dev(.*)', 
   '/api/user(.*)',
   '/api/events(.*)',
   '/', 

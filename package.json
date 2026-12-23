@@ -1,12 +1,13 @@
 {
-  "name": "multimeet-temp",
+  "name": "multimeet",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seed": "node seed.mjs"
   },
   "dependencies": {
     "@clerk/localizations": "^4.2.4",

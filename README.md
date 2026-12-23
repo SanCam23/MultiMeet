@@ -1,5 +1,7 @@
 # MultiMeet
 
+**[Ver la demo](https://multi-meet-sigma.vercel.app)** · Proyecto en equipo de Ingeniería Multimedia, Universidad de Alicante
+
 MultiMeet es una aplicación web moderna y adaptable (responsive) diseñada con un objetivo claro: **conectar a las personas a través de experiencias y eventos compartidos**. 
 
 En un mundo cada vez más digital, MultiMeet busca romper la barrera de la pantalla facilitando la interacción en el mundo real. Nuestro objetivo principal es proporcionar una plataforma integral, accesible e intuitiva donde cualquier persona pueda descubrir, crear y organizar eventos locales. Ya sea un encuentro deportivo, una exposición de arte, un grupo de estudio o una reunión social, MultiMeet centraliza todas estas actividades en un mapa interactivo, fomentando la creación de comunidades locales más fuertes, activas y conectadas.
@@ -36,14 +38,14 @@ Para obtener una copia local y ejecutarla en tu máquina, sigue estos sencillos 
 
 ### Prerrequisitos
 
-- Node.js (se recomienda la versión v18.0.0 o superior)
+- Node.js 22.12 o superior
 - Gestor de paquetes: npm, yarn, pnpm, o bun
 
 ### Instalación
 
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/tu-usuario/multimeet.git
+   git clone https://github.com/SanCam23/MultiMeet.git
    ```
 
 2. Navega al directorio del proyecto:
@@ -60,17 +62,9 @@ Para obtener una copia local y ejecutarla en tu máquina, sigue estos sencillos 
    pnpm install
    ```
 
-4. Configura tus variables de entorno:
-   Crea un archivo `.env.local` en la raíz del proyecto y añade las credenciales requeridas para MongoDB, Clerk y Dropbox.
-   ```env
-   multimeet_MONGODB_URI=tu_mongodb_uri
-   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=tu_clerk_publishable_key
-   CLERK_SECRET_KEY=tu_clerk_secret_key
-   CLERK_WEBHOOK_SECRET=tu_clerk_webhook_secret
-   DROPBOX_APP_KEY=tu_dropbox_app_key
-   DROPBOX_APP_SECRET=tu_dropbox_app_secret
-   DROPBOX_REFRESH_TOKEN=tu_dropbox_refresh_token
-   GROQ_API_KEY=tu_groq_api_key
+4. Configura tus variables de entorno. Copia la plantilla y rellena las claves de MongoDB, Clerk, Dropbox y Groq:
+   ```bash
+   cp .env.example .env.local
    ```
 
 5. Inicia el servidor de desarrollo:
@@ -81,6 +75,10 @@ Para obtener una copia local y ejecutarla en tu máquina, sigue estos sencillos 
    ```
 
 6. Abre [http://localhost:3000](http://localhost:3000) en tu navegador para ver la aplicación en funcionamiento.
+
+### Datos de demostración
+
+`npm run seed` crea tres organizadores ficticios y ocho eventos en Alicante con fechas futuras. Se puede repetir cuando caduquen: solo sustituye los eventos de demostración. Para comprobar los datos sin guardar nada, usa `npm run seed -- --dry-run`.
 
 ## 👨‍💻 Equipo de Desarrollo
 
