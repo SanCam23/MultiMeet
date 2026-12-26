@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { deleteDropboxFileBySharedUrl } from "@/lib/dropbox";
+import { deleteDropboxFileBySharedUrl } from "../lib/dropbox.js";
 
 async function cleanupEventDropboxMedia(eventDoc) {
   if (!eventDoc) {
